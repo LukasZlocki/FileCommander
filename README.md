@@ -4,6 +4,8 @@ A Norton Commander-style, keyboard-driven, dual-panel file manager for the Linux
 
 The screen is split into a left and a right panel. Each panel shows a folder's contents in multi-column, column-major order. Use the arrow keys to move between items and open folders. Both panels start in the current working directory.
 
+![FileCommander dual-panel layout](docs/images/screenshot.png)
+
 ## Features
 
 - Dual-panel layout with an active-panel cursor and a status line in each panel.
