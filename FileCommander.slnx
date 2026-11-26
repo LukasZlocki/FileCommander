@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FileCommander.Application/FileCommander.Application.csproj" />
+    <Project Path="src/FileCommander.Domain/FileCommander.Domain.csproj" />
+    <Project Path="src/FileCommander.Infrastructure/FileCommander.Infrastructure.csproj" />
+    <Project Path="src/FileCommander.UI/FileCommander.UI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FileCommander.Tests/FileCommander.Tests.csproj" />
+  </Folder>
+</Solution>

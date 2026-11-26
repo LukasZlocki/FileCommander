@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=File Commander
+Comment=Dual-panel file manager
+Exec=x-terminal-emulator -e @HOME@/.local/bin/file-commander
+Terminal=false
+Categories=Utility;FileTools;
