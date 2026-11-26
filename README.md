@@ -101,9 +101,3 @@ This is an early-stage project. The following are not implemented yet:
 - Launching executables or opening files with `xdg-open`.
 - Configuration persistence.
 - Correct width handling for wide characters (CJK, emoji).
-
-See [docs/dual-panel-plan.md](docs/dual-panel-plan.md) for the detailed plan and open items.
-
-## License
-
-Specify a license for this project.
